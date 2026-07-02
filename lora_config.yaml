@@ -1,0 +1,5 @@
+
+lora_parameters:
+  rank: 4
+  scale: 4.0
+  dropout: 0.05
