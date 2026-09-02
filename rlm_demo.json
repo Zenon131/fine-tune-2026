@@ -1,0 +1,33 @@
+[
+  {
+    "scenario": "multi_source",
+    "query": "What should I actually work on today, given my calendar, my todos, and my energy?",
+    "answer": "Answering what to do today requires looking at three key things: your calendar, your pending tasks, and your energy level. \ud83c\udf1f  \n\n**Step 1:** Inspect your calendar for meetings, deadlines, and any blocks you marked as \"no meeting.\"  \n**Step 2:** List all your current todo items (from the `todos` file).  \n**Step 3:** Calculate your remaining energy points (e.g., from yesterday's tasks) to decide which task will yield the most joy.  \n\nCombine these insights with a quick brainstorm: what feels *your* thing? A new feature, a fun refactoring, or a personal project you've been thinking about.  \n\nFinal answer: \ud83c\udf08 **Start by picking something that aligns with your energy and lets you shine today!** If you need help narrowing down the choices, I can give you a quick list of low-commitment projects to kick off.",
+    "transcript": [
+      {
+        "step": 1,
+        "type": "exec",
+        "code": "# Plan from model: \nprint('(model returned a plan, not code)')",
+        "output": "(model returned a plan, not code)\n",
+        "error": null,
+        "time_s": 0.27
+      },
+      {
+        "step": 2,
+        "type": "exec",
+        "code": "# Plan from model: \nprint('(model returned a plan, not code)')",
+        "output": "(model returned a plan, not code)\n",
+        "error": null,
+        "time_s": 0.22
+      },
+      {
+        "step": 3,
+        "type": "answer",
+        "content": "Answering what to do today requires looking at three key things: your calendar, your pending tasks, and your energy level. \ud83c\udf1f  \n\n**Step 1:** Inspect your calendar for meetings, deadlines, and any blocks you marked as \"no meeting.\"  \n**Step 2:** List all your current todo items (from the `todos` file).  \n**Step 3:** Calculate your remaining energy points (e.g., from yesterday's tasks) to decide which task will yield the most joy.  \n\nCombine these insights with a quick brainstorm: what feels *your* thing? A new feature, a fun refactoring, or a personal project you've been thinking about.  \n\nFinal answer: \ud83c\udf08 **Start by picking something that aligns with your energy and lets you shine today!** If you need help narrowing down the choices, I can give you a quick list of low-commitment projects to kick off.",
+        "time_s": 2.89
+      }
+    ],
+    "total_steps": 3,
+    "total_time_s": 3.39
+  }
+]

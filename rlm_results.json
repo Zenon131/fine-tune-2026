@@ -1,0 +1,8 @@
+[
+  {
+    "scenario": "interruption_recovery",
+    "answer": "You were editing dashboard.tsx and paused for standup. Want me to drop you back in? \ud83d\ude80",
+    "total_steps": 3,
+    "total_time_s": 3.29
+  }
+]
